@@ -1,0 +1,1 @@
+f=require('fs'),[p]=f.readdirSync('/input'),f.writeFileSync('/output/'+p.replace('in','out'),(f.readFileSync('/input/'+p)+'').split('\n').slice(1).join('\n').replace(/(.)\1*/g,m=>m.length+m[0]))
